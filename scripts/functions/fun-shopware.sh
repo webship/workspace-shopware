@@ -272,7 +272,8 @@ function shopware_build() {
     { echo 'shopware' ; shopware_account_line ; } | shopware_answers admin | shopware_site configure > /dev/null \
       || { echo "The workspace account could not be written." ; exit 1 ; } ;
     if [ "${account_name}" != 'admin' ] ; then
-      { printf '%s\n' "${account_pass}" ; printf 'admin|admin|||||administrator\n' ; } | shopware_answers "${account_name}" | shopware_site cancel > /dev/null ;
+      { printf '%s\n' "${account_pass}" ; printf 'admin|admin|||||administrator\n' ; } | shopware_answers "${account_name}" | shopware_site cancel > /dev/null \
+        || { echo "The installer's account (admin) could not be deleted." ; exit 1 ; } ;
     fi
     if [ "${ADD_USERS}" == 'yes' ] ; then
       set_shopware_users ;

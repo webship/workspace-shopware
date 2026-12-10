@@ -129,6 +129,9 @@ test('the accounts travel to the site script on its input as JSON, never on a co
   const src = read('scripts/functions/fun-shopware.sh');
   assert.doesNotMatch(src, /shopware_site [a-z]+ [^|]*\$\{?(account_pass|user_)/, 'no password on the command line of the site script');
   assert.match(read('scripts/shopware-site.php'), /stream_get_contents\(STDIN\)/, 'the site script reads its answers on stdin');
+  // The sync route refuses the entity "user" to the script's token: an account is deleted by its own route.
+  assert.match(read('scripts/shopware-site.php'), /call\('DELETE', "\/api\/user\/\{\$id\}"/, 'an account is deleted by its own route');
+  assert.match(src, /could not be deleted\." ; exit 1/, 'the build stops when the installer\'s account stays');
 });
 
 test('the build refuses what it should before anything is changed', () => {
