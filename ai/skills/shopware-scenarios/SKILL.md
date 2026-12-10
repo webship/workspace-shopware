@@ -48,6 +48,8 @@ Paid in advance and Invoice; the shipping methods Standard and Express. A suite 
 - The order confirmation mail is sent by the worker of the message queue: no worker, no mail.
 - The administration's product form works out the net price with the shop: a save before that is refused.
 - Opening an order in the administration makes a draft of it; the pack deletes the draft with the order.
+- A list of the administration is filtered by typing in its search bar; Enter there opens the bar's "Frequently
+  used" entry instead, so the step never presses it.
 - A wrong administration password answers 400 and a missing page 404, which the browser logs: such scenarios carry
   `@js-off`.
 
