@@ -1,0 +1,108 @@
+{
+  "name": "@webship.co/workspace-shopware",
+  "version": "1.0.0",
+  "description": "Shopware for Webship Workspace: the builder (`cmd-shopware-project.sh`, a shop of the open-source e-commerce platform, its Community Edition, from the production template it pins, on nginx, PHP and MariaDB in production mode with a worker for its message queue), its CLI tool (`cmd-tools-shopware-console.sh`), the default accounts (two of the administration, a customer of the storefront), the free demo catalogue, the shop step pack in the testing setup, and its AI agents, skills, commands and prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-shopware.git"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "features",
+    "scripts",
+    "testing",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "workspacePlugin": {
+    "name": "shopware",
+    "label": "Shopware",
+    "summary": "A builder for Shopware shops (the open-source Community Edition) with the demo catalogue, accounts and the step pack",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "typeActions": {
+      "shopware6": [
+        "sites",
+        "code"
+      ]
+    },
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-shopware-project.sh",
+        "commands/cmd-tools-shopware-console.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-shopware.sh"
+      ],
+      "args": [
+        "scripts/args/arg-shopware.sh",
+        "scripts/args/arg-shopware-console.sh"
+      ],
+      "machine": [
+        "scripts/shopware-site.php",
+        "scripts/catalogue-editor-privileges.json",
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/shopware-site-builder.md",
+        "ai/agents/shopware-tester.md"
+      ],
+      "skills": [
+        "ai/skills/shopware-scenarios"
+      ],
+      "commands": [
+        "ai/commands/shopware-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/shopware-build-and-test.md"
+      ]
+    },
+    "features": [
+      "features/shopware.feature"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.11",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
