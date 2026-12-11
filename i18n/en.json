@@ -1,0 +1,11 @@
+[
+  "--install --add-users --demo-data` from a sites folder (dev, test, sandboxes, demos):",
+  "--run \"",
+  ".ddev.site,",
+  "\"` (cache:clear), `--counts` says what the shop holds, `--tidy` removes what a stopped test run left.",
+  "` sets up webship-js with the shop step pack; `--run` runs the suite.",
+  "`bash cmd-shopware-project.sh",
+  "`bash cmd-tools-testing.sh",
+  "Its CLI: `bash cmd-tools-shopware-console.sh",
+  "the production template 6.7.17.0 the plugin pins, on a DDEV project of the type shopware6 (nginx, PHP 8.4, MariaDB 11.4) at https://"
+]
