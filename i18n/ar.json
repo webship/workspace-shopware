@@ -1,0 +1,13 @@
+{
+  "--install --add-users --demo-data` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --demo-data` من مجلد مواقع (dev، test، sandboxes، demos):",
+  "--run \"": "--run \"",
+  ".ddev.site,": ".ddev.site،",
+  "\"` (cache:clear), `--counts` says what the shop holds, `--tidy` removes what a stopped test run left.": "\"` (cache:clear)، ويوضّح `--counts` ما يحويه المتجر، ويزيل `--tidy` ما تركه تشغيل اختبار متوقف.",
+  "` sets up webship-js with the shop step pack; `--run` runs the suite.": "` يجهّز webship-js مع حزمة خطوات المتجر؛ ويشغّل `--run` مجموعة الاختبارات.",
+  "`bash cmd-shopware-project.sh": "`bash cmd-shopware-project.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "Its CLI: `bash cmd-tools-shopware-console.sh": "واجهة أوامره: `bash cmd-tools-shopware-console.sh",
+  "the production template 6.7.17.0 the plugin pins, on a DDEV project of the type shopware6 (nginx, PHP 8.4, MariaDB 11.4) at https://": "قالب الإنتاج 6.7.17.0 الذي تثبّته الإضافة، على مشروع DDEV من النوع shopware6 (nginx، PHP 8.4، MariaDB 11.4) على https://",
+  "Shopware": "Shopware",
+  "A builder for Shopware shops (the open-source Community Edition) with the demo catalogue, accounts and the step pack": "منشئ لمتاجر Shopware (إصدار Community Edition مفتوح المصدر) مع كتالوج العرض والحسابات وحزمة الخطوات"
+}
