@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-shopware",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shopware for Webship Workspace: the builder (`cmd-shopware-project.sh`, a shop of the open-source e-commerce platform, its Community Edition, from the production template it pins, on nginx, PHP and MariaDB in production mode with a worker for its message queue), its CLI tool (`cmd-tools-shopware-console.sh`), the default accounts (two of the administration, a customer of the storefront), the free demo catalogue, the shop step pack in the testing setup, and its AI agents, skills, commands and prompts.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
