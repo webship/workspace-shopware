@@ -114,6 +114,10 @@ again, it adds what is missing and keeps what you changed.
 | Command | `shopware-test` | `/shopware-test <shop> [feature or tag]`: set the stack up, run, report |
 | Prompt | `shopware-build-and-test` | Build a shop with its accounts and the demo catalogue, then prove it with its first feature |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC, see [LICENSE](LICENSE). The plugin builds the shop from its own packages; it holds none of its code.
