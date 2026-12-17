@@ -1,5 +1,9 @@
 # @webship.co/workspace-shopware
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-shopware) · [GitHub](https://github.com/webship/workspace-shopware) · [Issues](https://github.com/webship/workspace-shopware/issues) · [Changelog](https://github.com/webship/workspace-shopware/blob/1.0.x/CHANGELOG.md) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/shopware) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Shopware 6, the open-source e-commerce platform, for the [Webship Workspace](https://github.com/webship/workspace),
 container-based (DDEV by default). Only its **Community Edition** (MIT): the plugin installs no paid or commercial
 extension and signs in to no account of the vendor and no store. The plugin brings:
@@ -22,6 +26,8 @@ bash core/scripts/plugins.sh --require @webship.co/workspace-shopware --with-nee
 bash core/scripts/plugins.sh --activate shopware --with-needs
 bash core/scripts/plugins.sh --install shopware
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require shopware --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The plugin has nothing to configure.
 
@@ -117,6 +123,18 @@ again, it adds what is missing and keeps what you changed.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Shopware (the build makes them with its own tools).
+
+| User | Role in Shopware | What they can do |
+| --- | --- | --- |
+| `administrator` | administrator | Everything |
+| `editor` | ACL role Catalogue editor (custom) | Products only |
+| `customer` | customer | Storefront account |
+
+Roles as Shopware documents them: https://docs.shopware.com/en/shopware-6-en/settings/system/user
 
 ## License
 
